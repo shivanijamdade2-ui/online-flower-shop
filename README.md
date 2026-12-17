@@ -1,3 +1,3 @@
-# online-flower-shop
+# online-flowershop
 my first repository
 author by Shivani
